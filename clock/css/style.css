@@ -1,0 +1,17 @@
+body{
+    background-color: #040808;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.clock{
+    color: #1F87C3;
+
+    font-size: 40px;
+    font-family: Consolas; 
+
+}

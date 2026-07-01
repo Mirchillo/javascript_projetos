@@ -1,0 +1,134 @@
+body{   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #737373;
+
+    height: 100vh;
+    font-family: Consolas;
+
+    position: relative;
+}
+
+.calculator{
+    display: flex;
+    justify-content: center;
+
+
+    padding: 200px;
+    padding-top: 230px;
+    padding-bottom: 230px;
+    
+    background-color: #ECECEC;
+    border: 2px solid #C9C9C9;
+    border-radius: 10px;
+
+    margin: 0px;
+
+    position: relative;
+}
+
+.display{    
+    display: flex;
+
+    background-color: white;
+
+    position: absolute;
+    top: 0; left: 1;
+
+    margin-top: 10px;
+
+    font-family: Calibri;
+
+    border: 2px solid #C9C9C9;
+    border-radius: 10px;
+
+    width: 377.2px;
+    height: 72.63px;
+}
+
+.display h1{
+    display: flex;
+    flex-direction: row;
+
+    position: relative;
+    right: 0;
+    left: 20px;
+    font-family: Consolas;
+}
+
+.operators{
+    display: flex;
+    flex-direction: row;
+
+    position: absolute;
+    top: 90px; left: 1;
+}
+
+.summary button{
+    background-color: #bfbfbf;
+ 
+        
+}
+
+.subtraction button{
+    background-color: #bfbfbf;
+   
+    
+}
+
+.multiplication button{
+    background-color: #bfbfbf;
+   
+    
+}
+
+.division button{
+    background-color: #bfbfbf;
+    
+    
+}
+
+button{
+    margin: 5px;
+    font-family: Consolas;
+
+    width: 87.91px;
+    height: 62.8px;
+    font-size: 25px;
+
+    transition-duration: 0.4s;
+    border: 2px solid #a3a3a3;
+
+    border-radius: 5px;
+}
+
+button:hover{
+    background-color: #a4a4a4;
+}
+
+button:active{
+    transform: scale(0.95);
+}
+
+.numpad{
+    display: flex;
+    flex-wrap: wrap;
+
+    position: absolute;
+    top: 160px; left: 4.5px;
+    right: 80px;
+}
+
+.result{
+    display: flex;
+    flex-wrap: wrap;
+
+    position: absolute;
+    top: 160px; right: 4.5px;
+}
+
+.result button{
+    height: 281px;
+}

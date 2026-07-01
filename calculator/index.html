@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+</head>
+<body>
+    <section>
+        <div class="calculator">
+            <div class="display">
+                <h1 id="value">0</h1>
+            </div>
+
+            <div class="operators">
+                <div class="btn summary">
+                    <button onclick="Sum()">+</button>
+                </div>
+                <div class="btn subtraction">
+                    <button onclick="Sub()">-</button>
+                </div>
+                <div class="btn multiplication">
+                    <button onclick="Multi()">×</button>
+                </div>
+                <div class="btn division">
+                    <button onclick="Div()">÷</button>
+                </div>
+            </div>
+
+            <div class="numpad">
+                <button onclick="number_7()">7</button>
+                <button onclick="number_8()">8</button>
+                <button onclick="number_9()">9</button>
+                <button onclick="number_4()">4</button>
+                <button onclick="number_5()">5</button>
+                <button onclick="number_6()">6</button>
+                <button onclick="number_1()">1</button>
+                <button onclick="number_2()">2</button>
+                <button onclick="number_3()">3</button>
+                <button onclick="number_0()">0</button>
+                <button onclick="dot()">.</button>
+                <button onclick="reset_c()">C</button>
+            </div>
+
+            <div class="result">
+                <button onclick="Result()">=</button>
+            </div>
+
+        </div>
+    </section>
+</body>
+</html>
